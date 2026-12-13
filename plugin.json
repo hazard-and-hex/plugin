@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hazard-and-hex",
+  "version": "0.1.0",
+  "description": "Battle maps for your next D&D session. Describe your encounter, get a stunning map and a quick set of notes to run it. Print it or take it to your VTT.",
+  "author": {
+    "name": "Hazard & Hex",
+    "url": "https://hazardandhex.com"
+  },
+  "homepage": "https://hazardandhex.com",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Hazard & Hex",
+        "shortDescription": "Make D&D battle maps",
+        "longDescription": "How it works\n\n1. Connect ChatGPT to Hazard & Hex.\n2. Describe your encounter idea.\n3. Get a battle map and a quick set of notes to run the encounter.\n4. Print it or take it to your VTT.\n\nAbout\n\nHey there, I’m Toby. A fellow Dungeon Master, a product designer, and the creator of Hazard & Hex.\n\nI built this because I’ve seen too many combats devolve into trading hit points in a barren room. I saw my players doing the exact same thing every turn and I knew I could do better.\n\nElevation, cover, hazards, mid-combat potion power-ups: the game gives us the tools to make combat more interesting, but there’s so much to prep it’s hard to remember it all.\n\nMy goal is to help you run incredible, tactical encounters. I want to make it easy for you to turn your ideas into jaw-dropping worlds for your players to explore. I want you to feel at ease running it live. And above all, I want you and your players to share more gasps and belly laughs seeing the dice land on your table playing this wonderful game.\n\nMay you roll high.\n\n— Toby",
+        "developerName": "Hazard & Hex",
+        "category": "Creativity",
+        "websiteURL": "https://hazardandhex.com",
+        "supportURL": "https://hazardandhex.com/help",
+        "privacyPolicyURL": "https://hazardandhex.com/privacy",
+        "termsOfServiceURL": "https://hazardandhex.com/terms",
+        "defaultPrompt": [
+          "Make a battle map for a goblin ambush at a rope bridge over a gorge, at night.",
+          "Build a two-floor wizard's tower my level 5 party has to break into.",
+          "A kobold warren in a hillside cave, with a stream and a trapped tunnel."
+        ],
+        "brandColor": "#cc3628",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

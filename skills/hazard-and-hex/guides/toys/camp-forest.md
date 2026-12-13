@@ -1,0 +1,15 @@
+# Toys: camp and forest
+
+Read when a fight is set in a camp or a forest. The rule families (fire, drop, roll, swing, slick, burst, tangle, fast water) are in `new-map`.
+
+- **Collapsing tent** (toy) · `tent` · Cut both support ropes or shove the pole (an action, from beside it): the canvas drops on everyone inside, the tangle rule (DC 10 Strength). One use.
+- **Beehive** (toy) · `beehive` · Knock it over (an action beside it, or a hit against AC 10): angry bees fill a 5-ft radius for 2 rounds. Enter or start a turn there: DC 12 Con save or poisoned until the end of your next turn and 1d4 piercing per party level, once a turn. Fits a farm, an orchard, a woodland camp.
+- **Boulder on a slope** (toy) · `boulder` above a slope · Shove it (an action and DC 12 Strength): the roll rule, 30 ft downhill. Fits a cave hillside, a lighthouse rise, oasis rocks, a heap of waste stone by a forge.
+- **Rope bridge** (toy) · a `bridge` connector named "rope bridge" · Cut it from either anchor (an action, or a damaging hit): anyone on it makes a DC 12 Dex save to cling to the near edge or falls by the game's rules. Gone for good; keep another route unless the request wants a trap. Hang it over water or a short drop: a cave stream, a ravine.
+- **Scroll of web** (loot) · a `crate` in the stolen cargo · The game's spell, placed where it can close a real route or be lit by another toy.
+- **Rope trap on a bent young tree** (trap) · a `trap` marker by a `tree` · Clue: a loop of cord under the leaves, a young tree bent too far (DC 12 to spot). Step in: DC 12 Dex save or hoisted 10 ft by the ankle and restrained until an adjacent ally cuts the line (an action) or you escape (an action, DC 12 Acrobatics or Strength); a short fall when cut. One use until reset.
+- **Falling-log trap** (trap) · `log`, propped, with a marker · Clue: the propped log and a wire. The drop rule along a 10-ft stretch of path; the log stays as cover. One use.
+- **Falling net** (trap) · a marker · Clue: a wire 3 in off the ground, the bundle overhead (DC 10). The tangle rule on a 10-ft square (DC 12 Dex save to avoid it). One use. Fits a cave, a ship's support ropes.
+- **False floor and spiked pit** (trap) · a marker · Clue: leaves laid too neatly, no footprints (DC 12). The first load: DC 12 Dex save or fall 10 ft onto stakes, the game's fall damage plus 1d6 piercing per party level. The hole stays; out with a hand up or DC 10 Athletics. Fits a cave tunnel, a tomb.
+- **Bear trap** (trap) · `bear trap`, DM-only while hidden (`secrets`), with a marker · Clue: a chain stake, a disturbed patch (DC 13). Step in: DC 12 Dex save or 1d4 piercing per party level and restrained until an action and DC 12 Strength (or tools). A mount that steps in stops; its rider makes a DC 12 Dex save or falls prone. One use. Fits the snow outside a stockade gate.
+- **Lookout platform collapse** (set piece) · a `platform` on open posts · Knock out its two outer posts (an action each, DC 12 Strength, or a hit): it tips; everyone on it falls by the game's rules, and the 10-ft square below takes the drop rule. Wreckage stays as cover. Only when the platform is central to the fight.

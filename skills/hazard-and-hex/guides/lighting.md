@@ -1,0 +1,9 @@
+# Lighting
+
+Read for night scenes or changes to lights.
+
+Light is day unless the DM's ask sets the scene at night ("tonight", "at 2am", "by moonlight") or asks for darkness ("pitch black", "unlit", "lights out"); then set `light: "night"`. An underground site alone, such as a cave, crypt or cellar, usually stays day; light its torches and braziers anyway. Set it in the first save, or later with `set_map_description`; it covers every level. Give a level its own `light` with `put_levels` only when it differs from the map. On a dark map, place the campfires, lanterns and braziers the scene needs, and no more. An open tavern, inn or shop is lit throughout, not by its one fire: besides its hearth, set a lantern beside most tables and a wall sconce every four or five squares, about one light for every 20 to 25 squares of floor (a 160-square common room takes seven or eight), so no part of the floor people use is more than about three squares from a light. A building with a lit fire or lantern inside shows lit windows. Black-and-white and print don't change.
+
+The Underdark keeps its own dim light with `light: "day"` unless the DM asks otherwise. At night the Underdark’s lights go out. Fires, luminous mushrooms, crystals and lit carvings still give light. For a moonlit town over a still-lit Underdark, set the map to night and the Underdark level to day.
+
+On a night or Underdark map, lit carvings cast a pool of light on the ground. A `moon circle` glows green and a `spiral circle` glows blue-green. Both leave the floor open. The thorn, spiral, moon, split, sun and eclipse rune stones always glow. For a cooler light, use a `glowing rune stone` or put `glowing` before `great rune stone`, `riven stone`, `monolith`, `rune monolith` or `heart stone`. Send the same size, traversal and opacity as the unlit stone. See `objects/wilds` for sizes.

@@ -1,0 +1,14 @@
+{
+  "name": "hazard-and-hex",
+  "displayName": "Hazard & Hex",
+  "version": "0.1.0",
+  "description": "Battle maps for your next D&D session. Describe your encounter, get a stunning map and a quick set of notes to run it. Print it or take it to your VTT.",
+  "author": { "name": "Hazard & Hex", "url": "https://hazardandhex.com" },
+  "homepage": "https://hazardandhex.com",
+  "documentationUrl": "https://hazardandhex.com/help",
+  "supportUrl": "https://hazardandhex.com/help#questions",
+  "privacyPolicyUrl": "https://hazardandhex.com/privacy",
+  "termsOfServiceUrl": "https://hazardandhex.com/terms",
+  "icon": "./assets/logo.png",
+  "license": "MIT"
+}
