@@ -9,6 +9,6 @@
   "supportUrl": "https://hazardandhex.com/help#questions",
   "privacyPolicyUrl": "https://hazardandhex.com/privacy",
   "termsOfServiceUrl": "https://hazardandhex.com/terms",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT"
 }
