@@ -15,6 +15,17 @@ The Hazard & Hex connector, and the guides Claude follows to build a good map: l
 
 The maps Claude builds, with their notes and Encounter Guide, go to your Hazard & Hex account at `https://mcp.hazardandhex.com/mcp`. If you ask Claude to send feedback, it sends Toby a short summary in its own words, never the conversation, and your exact words only if you ask it to.
 
+## What it can change
+
+Claude works only on the maps in your own Hazard & Hex account, and only as part of what you ask for. It can:
+
+- create, rename and edit maps;
+- delete parts of a map, like a wall, a room or an empty level, and replace a level's ground, a map's notes or its Encounter Guide;
+- make a print file for you to download;
+- send feedback to Toby, who makes Hazard & Hex, only when you ask. It sends a short summary in its own words, never your conversation.
+
+It never deletes a whole map, never shares your maps or changes who can open them, and never pays for anything.
+
 ## About
 
 Hey there, I’m Toby. A fellow Dungeon Master, a product designer, and the creator of Hazard & Hex.
