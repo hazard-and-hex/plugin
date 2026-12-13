@@ -30,9 +30,9 @@ Five asks to try, in order, in one chat, signed in with your own Hazard & Hex ac
 
 > Print the bridge map at one inch a square on Letter paper, and give me the Encounter Guide as a booklet I can fold.
 
-**What should happen:** the reply gives two PDF links, each with its page count.
+**What should happen:** the reply gives two print links, one for the map and one for the Encounter Guide booklet, each with its page count.
 
-**How to see it worked:** the map PDF is the players' map on overlapping sheets, with no Tips marks. The booklet PDF prints two pages a side to fold and staple, with each area's features and creatures.
+**How to see it worked:** open each link while signed in. The map prints the players' map on overlapping sheets, with no Tips marks. The booklet prints two pages a side to fold and staple, with each area's features and creatures.
 
 ## 5. A map with two floors
 
