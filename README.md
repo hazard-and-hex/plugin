@@ -2,14 +2,14 @@
 
 ## How it works
 
-1. Connect Claude to Hazard & Hex.
+1. Add Hazard & Hex, then sign in when Claude asks.
 2. Describe your encounter idea.
 3. Get a battle map and a quick set of notes to run the encounter.
 4. Print it or take it to your VTT.
 
 ## What's inside
 
-The Hazard & Hex connector, and the guides Claude follows to build a good map: layout, light, traps and the Encounter Guide.
+The Hazard & Hex connector, and the skill Claude follows to build a good map. Claude reads the guides it needs, on layout, light, traps and the Encounter Guide, from the Hazard & Hex server.
 
 ## What it sends
 
